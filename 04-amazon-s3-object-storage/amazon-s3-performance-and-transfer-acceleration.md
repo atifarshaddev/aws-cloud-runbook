@@ -4,7 +4,7 @@ This technical document details the engineering specifications behind paralleliz
 
 ---
 
-## 📦 1. Parallelized Data Ingestion: Multi-Part Upload Engine
+## 📦 1. Parallel Data Ingestion: Multi-Part Upload Engine
 
 When transferring large assets over standard network connections, a single-stream HTTP POST request introduces significant risk: any network jitter, packet drop, or connection timeout will forcefully crash the entire transfer payload, corrupting the upload and forcing the application to restart from zero.
 
